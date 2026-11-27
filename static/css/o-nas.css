@@ -1,0 +1,55 @@
+.Content {
+    padding: 40px 60px;
+}
+
+.Title-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 50px;
+}
+
+.Title-wrap h1 {
+    font-family: 'Gluten', sans-serif;
+    font-weight: 700;
+    line-height: 1.2;
+    color: #000000;
+    letter-spacing: 0%;
+    margin: 0;
+    font-size: 28px;
+}
+
+.Title-wrap .line {
+    width: 300px;
+    height: 2px;
+    background-color: black;
+}
+
+.onas-text {
+    font-size: 24px;
+    font-weight: bold;
+    max-width: 900px;
+    line-height: 1.4;
+    margin: 0 auto 50px auto;
+    font-family: sans-serif;
+}
+
+.map-block {
+    width: 100%;
+    height: 500px;
+    background-color: #ccc;
+    position: relative;
+    background-image: url('/static/img/map.jpg');
+    background-size: cover;
+}
+
+.map-white-card {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    width: 300px;
+    height: 300px;
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
